@@ -1,6 +1,6 @@
 # Web App Games Catalog
 
-Private umbrella catalog for the **6** repositories in the SudarshanTechLabs **Web App Games** category.
+Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **Web App Games** category.
 
 ## Repositories
 
@@ -12,6 +12,7 @@ Private umbrella catalog for the **6** repositories in the SudarshanTechLabs **W
 | [RivieraRush](https://github.com/SUDARSHANCHAUDHARI/RivieraRush) | A racing game along a sunny coast, played with the keyboard in the browser | JavaScript | Private |
 | [ShorelineGunner](https://github.com/SUDARSHANCHAUDHARI/ShorelineGunner) | Hold the beach against waves of machines from one gun, in the browser | JavaScript | Private |
 | [ToyboxRally](https://github.com/SUDARSHANCHAUDHARI/ToyboxRally) | A toy car race through the house and the garden, in the browser | JavaScript | Private |
+| [TumbleThrottle](https://github.com/SUDARSHANCHAUDHARI/TumbleThrottle) | A one-thumb stunt bike over endless hills, in the browser | Unknown | Private |
 
 ## Catalog policy
 
