@@ -4,18 +4,17 @@ Audit date: 2026-12-28
 
 ## Summary
 
-- Repositories: 8
-- Private: 8
+- Repositories: 13
+- Private: 13
 - Public: 0
 - Archived: 0
-- Root README present: 7/8
+- Root README present: 13/13
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
-| JavaScript | 7 |
-| Unknown | 1 |
+| JavaScript | 13 |
 
 ## Scope and limitations
 
