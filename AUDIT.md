@@ -8,7 +8,7 @@ Audit date: 2026-12-28
 - Private: 8
 - Public: 0
 - Archived: 0
-- Root README present: 0/8
+- Root README present: 7/8
 
 ## Primary languages
 
