@@ -1,6 +1,6 @@
 # Web App Games Catalog
 
-Catalog of the **7** repositories in the SudarshanTechLabs **Web App Games** category.
+Catalog of the **8** repositories in the SudarshanTechLabs **Web App Games** category.
 
 Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
@@ -11,6 +11,7 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 | [CrosstownMayhem](https://github.com/SUDARSHANCHAUDHARI/CrosstownMayhem) | Drive freely through a busy city, or race three rivals through it, in the browser | JavaScript | Private |
 | [EndlessDrive](https://github.com/SUDARSHANCHAUDHARI/EndlessDrive) | A quiet drive on a road that never ends, played with the keyboard in the browser. | JavaScript | Private |
 | [KnuckleMile](https://github.com/SUDARSHANCHAUDHARI/KnuckleMile) | A motorcycle combat race down one long country road, in the browser | JavaScript | Private |
+| [MistlineDrift](https://github.com/SUDARSHANCHAUDHARI/MistlineDrift) | A longboard run down a misty mountain pass, in the browser | JavaScript | Private |
 | [RivieraRush](https://github.com/SUDARSHANCHAUDHARI/RivieraRush) | A racing game along a sunny coast, played with the keyboard in the browser | JavaScript | Private |
 | [ShorelineGunner](https://github.com/SUDARSHANCHAUDHARI/ShorelineGunner) | Hold the beach against waves of machines from one gun, in the browser | JavaScript | Private |
 | [ToyboxRally](https://github.com/SUDARSHANCHAUDHARI/ToyboxRally) | A toy car race through the house and the garden, in the browser | JavaScript | Private |
