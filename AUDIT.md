@@ -1,20 +1,21 @@
 # Web App Games Category Audit
 
-Audit date: 2026-12-28
+Audit date: 2026-12-30
 
 ## Summary
 
-- Repositories: 13
-- Private: 13
+- Repositories: 20 (13 with game code, 7 planned with basic files only)
+- Private: 20
 - Public: 0
 - Archived: 0
-- Root README present: 13/13
+- Root README present: 20/20
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
 | JavaScript | 13 |
+| None yet | 7 |
 
 ## Scope and limitations
 
