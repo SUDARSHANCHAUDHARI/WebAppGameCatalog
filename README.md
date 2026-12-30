@@ -6,28 +6,30 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 
 ## Repositories
 
-| Repository | Description | Primary language | Visibility |
-|---|---|---|---|
-| [CampfireMiles](https://github.com/SUDARSHANCHAUDHARI/CampfireMiles) | A calm motorcycle trip with friends, parcels and a campfire, in the browser (planned, no game code yet) | None yet | Private |
-| [CrosstownMayhem](https://github.com/SUDARSHANCHAUDHARI/CrosstownMayhem) | Drive freely through a busy city, or race three rivals through it, in the browser | JavaScript | Private |
-| [EndlessDrive](https://github.com/SUDARSHANCHAUDHARI/EndlessDrive) | A quiet drive on a road that never ends, played with the keyboard in the browser. | JavaScript | Private |
-| [GuardrailFury](https://github.com/SUDARSHANCHAUDHARI/GuardrailFury) | A takedown race on a coast road, in the browser | JavaScript | Private |
-| [HairpinHalo](https://github.com/SUDARSHANCHAUDHARI/HairpinHalo) | Drift a rear-drive car down a mountain pass, hairpin by hairpin, in the browser | JavaScript | Private |
-| [KnuckleMile](https://github.com/SUDARSHANCHAUDHARI/KnuckleMile) | A motorcycle combat race down one long country road, in the browser | JavaScript | Private |
-| [MeadowMile](https://github.com/SUDARSHANCHAUDHARI/MeadowMile) | A calm bicycle ride through sunflower fields, in the browser (planned, no game code yet) | None yet | Private |
-| [MistlineDrift](https://github.com/SUDARSHANCHAUDHARI/MistlineDrift) | A longboard run down a misty mountain pass, in the browser | JavaScript | Private |
-| [MonsoonApex](https://github.com/SUDARSHANCHAUDHARI/MonsoonApex) | A supercar race in the rain, in the browser | JavaScript | Private |
-| [MudlarkMoto](https://github.com/SUDARSHANCHAUDHARI/MudlarkMoto) | A motocross ride through a wet forest, seen from the rider's eyes, in the browser (planned, no game code yet) | None yet | Private |
-| [PowderHalo](https://github.com/SUDARSHANCHAUDHARI/PowderHalo) | A snowboard run with tricks down a snowy mountain, in the browser (planned, no game code yet) | None yet | Private |
-| [RiverWren](https://github.com/SUDARSHANCHAUDHARI/RiverWren) | A small bird flies through a river valley with one button, in the browser (planned, no game code yet) | None yet | Private |
-| [RivieraRush](https://github.com/SUDARSHANCHAUDHARI/RivieraRush) | A racing game along a sunny coast, played with the keyboard in the browser | JavaScript | Private |
-| [ShorelineGunner](https://github.com/SUDARSHANCHAUDHARI/ShorelineGunner) | Hold the beach against waves of machines from one gun, in the browser | JavaScript | Private |
-| [SilentSkyline](https://github.com/SUDARSHANCHAUDHARI/SilentSkyline) | An endless supercar drive through a big city, in the browser | JavaScript | Private |
-| [SwitchbackSprint](https://github.com/SUDARSHANCHAUDHARI/SwitchbackSprint) | A downhill bicycle ride on a mountain path, in the browser (planned, no game code yet) | None yet | Private |
-| [TimberGravel](https://github.com/SUDARSHANCHAUDHARI/TimberGravel) | A gravel rally through four forests against the clock, in the browser | JavaScript | Private |
-| [ToyboxRally](https://github.com/SUDARSHANCHAUDHARI/ToyboxRally) | A toy car race through the house and the garden, in the browser | JavaScript | Private |
-| [TumbleThrottle](https://github.com/SUDARSHANCHAUDHARI/TumbleThrottle) | A dirt bike over hills, gaps and scrap, seen from the side, in the browser | JavaScript | Private |
-| [WakeRunner](https://github.com/SUDARSHANCHAUDHARI/WakeRunner) | A speedboat race over waves and ramps, in the browser (planned, no game code yet) | None yet | Private |
+**LIVE**: the game can be played at its URL. **WIP**: work in progress, the URL is added when the game is live.
+
+| Repository | Description | URL | Status | Primary language | Visibility |
+|---|---|---|---|---|---|
+| [CampfireMiles](https://github.com/SUDARSHANCHAUDHARI/CampfireMiles) | A calm motorcycle trip with friends, parcels and a campfire, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
+| [CrosstownMayhem](https://github.com/SUDARSHANCHAUDHARI/CrosstownMayhem) | Drive freely through a busy city, or race three rivals through it, in the browser | [crosstownmayhem-game.sudarshantechlabs.com](https://crosstownmayhem-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [EndlessDrive](https://github.com/SUDARSHANCHAUDHARI/EndlessDrive) | A quiet drive on a road that never ends, played with the keyboard in the browser. | [endlessdrive-game.sudarshantechlabs.com](https://endlessdrive-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [GuardrailFury](https://github.com/SUDARSHANCHAUDHARI/GuardrailFury) | A takedown race on a coast road, in the browser | [guardrailfury-game.sudarshantechlabs.com](https://guardrailfury-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [HairpinHalo](https://github.com/SUDARSHANCHAUDHARI/HairpinHalo) | Drift a rear-drive car down a mountain pass, hairpin by hairpin, in the browser | [hairpinhalo-game.sudarshantechlabs.com](https://hairpinhalo-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [KnuckleMile](https://github.com/SUDARSHANCHAUDHARI/KnuckleMile) | A motorcycle combat race down one long country road, in the browser | [knucklemile-game.sudarshantechlabs.com](https://knucklemile-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [MeadowMile](https://github.com/SUDARSHANCHAUDHARI/MeadowMile) | A calm bicycle ride through sunflower fields, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
+| [MistlineDrift](https://github.com/SUDARSHANCHAUDHARI/MistlineDrift) | A longboard run down a misty mountain pass, in the browser | [mistlinedrift-game.sudarshantechlabs.com](https://mistlinedrift-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [MonsoonApex](https://github.com/SUDARSHANCHAUDHARI/MonsoonApex) | A supercar race in the rain, in the browser | [monsoonapex-game.sudarshantechlabs.com](https://monsoonapex-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [MudlarkMoto](https://github.com/SUDARSHANCHAUDHARI/MudlarkMoto) | A motocross ride through a wet forest, seen from the rider's eyes, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
+| [PowderHalo](https://github.com/SUDARSHANCHAUDHARI/PowderHalo) | A snowboard run with tricks down a snowy mountain, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
+| [RiverWren](https://github.com/SUDARSHANCHAUDHARI/RiverWren) | A small bird flies through a river valley with one button, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
+| [RivieraRush](https://github.com/SUDARSHANCHAUDHARI/RivieraRush) | A racing game along a sunny coast, played with the keyboard in the browser | [rivierarush-game.sudarshantechlabs.com](https://rivierarush-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [ShorelineGunner](https://github.com/SUDARSHANCHAUDHARI/ShorelineGunner) | Hold the beach against waves of machines from one gun, in the browser | [shorelinegunner-game.sudarshantechlabs.com](https://shorelinegunner-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [SilentSkyline](https://github.com/SUDARSHANCHAUDHARI/SilentSkyline) | An endless supercar drive through a big city, in the browser | [silentskyline-game.sudarshantechlabs.com](https://silentskyline-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [SwitchbackSprint](https://github.com/SUDARSHANCHAUDHARI/SwitchbackSprint) | A downhill bicycle ride on a mountain path, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
+| [TimberGravel](https://github.com/SUDARSHANCHAUDHARI/TimberGravel) | A gravel rally through four forests against the clock, in the browser | [timbergravel-game.sudarshantechlabs.com](https://timbergravel-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [ToyboxRally](https://github.com/SUDARSHANCHAUDHARI/ToyboxRally) | A toy car race through the house and the garden, in the browser | [toyboxrally-game.sudarshantechlabs.com](https://toyboxrally-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [TumbleThrottle](https://github.com/SUDARSHANCHAUDHARI/TumbleThrottle) | A dirt bike over hills, gaps and scrap, seen from the side, in the browser | [tumblethrottle-game.sudarshantechlabs.com](https://tumblethrottle-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+| [WakeRunner](https://github.com/SUDARSHANCHAUDHARI/WakeRunner) | A speedboat race over waves and ramps, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
 
 ## Catalog policy
 
