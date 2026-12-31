@@ -1,6 +1,6 @@
 # Web App Games Catalog
 
-Catalog of the **21** repositories in the SudarshanTechLabs **Web App Games** category.
+Catalog of the **22** repositories in the SudarshanTechLabs **Web App Games** category.
 
 Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
@@ -20,6 +20,7 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 | [MistlineDrift](https://github.com/SUDARSHANCHAUDHARI/MistlineDrift) | A longboard run down a misty mountain pass, in the browser | [mistlinedrift-game.sudarshantechlabs.com](https://mistlinedrift-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
 | [MonsoonApex](https://github.com/SUDARSHANCHAUDHARI/MonsoonApex) | A supercar race in the rain, in the browser | [monsoonapex-game.sudarshantechlabs.com](https://monsoonapex-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
 | [MudlarkMoto](https://github.com/SUDARSHANCHAUDHARI/MudlarkMoto) | A motocross ride through a wet forest, seen from the rider's eyes, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
+| [PebbleSiege](https://github.com/SUDARSHANCHAUDHARI/PebbleSiege) | Pull back a slingshot, let go and bring the towers down, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
 | [PowderHalo](https://github.com/SUDARSHANCHAUDHARI/PowderHalo) | A snowboard run with tricks down a snowy mountain, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
 | [RiverWren](https://github.com/SUDARSHANCHAUDHARI/RiverWren) | A small bird flies through a river valley with one button, in the browser (planned, no game code yet) | Coming soon | WIP | None yet | Private |
 | [RivieraRush](https://github.com/SUDARSHANCHAUDHARI/RivieraRush) | A racing game along a sunny coast, played with the keyboard in the browser | [rivierarush-game.sudarshantechlabs.com](https://rivierarush-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
