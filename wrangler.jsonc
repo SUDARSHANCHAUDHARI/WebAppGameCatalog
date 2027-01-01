@@ -1,5 +1,5 @@
 {
-  // games.sudarshantechlabs.com: the plain files in site/, without any server code.
+  // games.sudarshantechlabs.com: site/_redirects sends everything to sudarshantechlabs.com/apps/games.
   "name": "games-catalog",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
