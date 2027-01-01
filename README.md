@@ -2,7 +2,7 @@
 
 Catalog of the **22** repositories in the SudarshanTechLabs **Web App Games** category.
 
-**Play all 22 games: [games.sudarshantechlabs.com](https://games.sudarshantechlabs.com)**
+**Play all 22 games: [sudarshantechlabs.com/apps/games](https://sudarshantechlabs.com/apps/games)**
 
 Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
@@ -37,9 +37,10 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 
 ## The games page
 
-[games.sudarshantechlabs.com](https://games.sudarshantechlabs.com) is the folder `site/`: plain HTML and CSS, no build step. It runs as static files on Cloudflare Workers, set up in `wrangler.jsonc`.
+The games are listed at [sudarshantechlabs.com/apps/games](https://sudarshantechlabs.com/apps/games), a page of the main site. New games are added there.
 
-- New game: copy a card in `site/index.html`, and add its picture to `site/pictures/` as webp, 1280 and 640 wide.
+The old address, games.sudarshantechlabs.com, sends every visitor to that page with a permanent redirect (301). The rule is in `site/_redirects` and runs on Cloudflare Workers, set up in `wrangler.jsonc`. The other files in `site/` are the earlier page and are no longer shown.
+
 - Publish from `main`: `wrangler deploy`
 
 ## Catalog policy
@@ -55,7 +56,7 @@ See [AUDIT.md](AUDIT.md) for category counts and scope.
 
 ## About
 
-I'm Sudarshan Kishor Chaudhari, a Senior Quality Engineer, Test Automation specialist, and AI systems builder based in Bangkok, Thailand.
+I'm Sudarshan Kishor Chaudhari, a Senior Software Test Engineer, Test Automation specialist, and AI systems builder based in Bangkok, Thailand.
 
 I have 13+ years of experience in software quality engineering, working across SaaS, fintech, gaming, web, mobile, cloud, and digital signage platforms. My background combines hands-on test automation with QA leadership, test strategy, CI/CD, release quality, production investigation, and cross-platform validation.
 
