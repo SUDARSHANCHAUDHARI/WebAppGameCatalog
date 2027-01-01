@@ -1,6 +1,6 @@
 # Repository Instructions
 
-This documentation-only repository catalogs the Web App Games category.
+This repository catalogs the Web App Games category, and holds the public page games.sudarshantechlabs.com in `site/` (plain HTML and CSS, no build step).
 
 - Keep child project source in its own repository.
 - Verify repository state before changing descriptions, visibility, or status claims.

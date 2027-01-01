@@ -2,6 +2,8 @@
 
 Catalog of the **22** repositories in the SudarshanTechLabs **Web App Games** category.
 
+**Play all 22 games: [games.sudarshantechlabs.com](https://games.sudarshantechlabs.com)**
+
 Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
@@ -32,6 +34,13 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 | [ToyboxRally](https://github.com/SUDARSHANCHAUDHARI/ToyboxRally) | A toy car race through the house and the garden, in the browser | [toyboxrally-game.sudarshantechlabs.com](https://toyboxrally-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
 | [TumbleThrottle](https://github.com/SUDARSHANCHAUDHARI/TumbleThrottle) | A dirt bike over hills, gaps and scrap, seen from the side, in the browser | [tumblethrottle-game.sudarshantechlabs.com](https://tumblethrottle-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
 | [WakeRunner](https://github.com/SUDARSHANCHAUDHARI/WakeRunner) | A speedboat race over waves and ramps, in the browser | [wakerunner-game.sudarshantechlabs.com](https://wakerunner-game.sudarshantechlabs.com) | LIVE | JavaScript | Private |
+
+## The games page
+
+[games.sudarshantechlabs.com](https://games.sudarshantechlabs.com) is the folder `site/`: plain HTML and CSS, no build step. It runs as static files on Cloudflare Workers, set up in `wrangler.jsonc`.
+
+- New game: copy a card in `site/index.html`, and add its picture to `site/pictures/` as webp, 1280 and 640 wide.
+- Publish from `main`: `wrangler deploy`
 
 ## Catalog policy
 
